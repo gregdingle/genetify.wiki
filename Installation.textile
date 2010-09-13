@@ -1,3 +1,5 @@
+You don't need to install genetify on your own server. You can rely on the default public server and jump straight to [[usage]]. But if you want to, here are the instructions.
+
 Installing genetify on your own server
 ======================================
 
