@@ -1,5 +1,4 @@
-Head-to-head comparison with Google Website Optimizer
-====
+h2. Head-to-head comparison with Google Website Optimizer
 
 As far as I know, "Google Website Optimizer":https://www.google.com/analytics/siteopt/ is the only other free service for experimenting with different content on a live webpage. It is certainly the most popular. 
 
