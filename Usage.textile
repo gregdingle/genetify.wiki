@@ -33,7 +33,7 @@ Installation
 Insert a style tag into the head of a HTML document.
 
 <pre>
-    <style type="text/css" media="screen"> 
+    <style type="text/css" media="all"> 
         .v { display: none; }
         .genetify_disabled { display: none !important; } 
         .genetify_enabled { display: block !important; } 
