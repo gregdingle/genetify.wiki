@@ -1,12 +1,11 @@
 You don't need to install genetify on your own server. You can rely on the default public server and jump straight to [[usage]]. But if you want to, here are the instructions.
 
-Installing genetify on your own server
-======================================
+h2. Installing genetify on your own server
 
 Check out a copy of the code onto your server. Everything you need to run the web app is inside the sub-directory "genetify":http://github.com/gregdingle/genetify/tree/master/genetify. The rest is supporting files or experimental stuff. Setup follows a typical flow... set up database, webserver, filesystem permissions, base URL.
 
-Server setup
-------------
+h3. Server setup
+
 
 "Create a database":http://dev.mysql.com/doc/refman/5.1/en/create-database.html for genetify.
 "Execute":http://dev.mysql.com/doc/refman/5.0/en/batch-commands.html schema.sql in the new database.
@@ -42,8 +41,7 @@ http://yourserver.com/path-to-genetify/recorder.php?test=true
 
 Note: you may need to try it twice to pass the test.
 
-Client setup
-------------
+h3. Client setup
 
 Install "Firebug":http://getfirebug.com/. Genetify uses Firebug to log messages.
 
