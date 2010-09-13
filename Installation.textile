@@ -28,11 +28,10 @@ vi genetify/CONFIG.php
 
 Put the genetify sub-directory (or a symlink pointing to it) in a directory served by your webserver. PHP must be installed and enabled.
 
-"Set filesystem permissions":http://www.perlfect.com/articles/chmod.shtml to read and write in the "genetify/cache":http://github.com/gregdingle/genetify/tree/master/genetify/cache directory, and the "genetify/Browscap/cache":http://github.com/gregdingle/genetify/tree/master/genetify/Browscap/cache directory. 
+"Set filesystem permissions":http://www.perlfect.com/articles/chmod.shtml to read and write in the "genetify/cache":http://github.com/gregdingle/genetify/tree/master/genetify/cache directory. 
 
 <pre>
 chmod 777 genetify/cache
-chmod 777 genetify/Browscap/cache
 </pre>
 
 Test the installation from your browser by opening:
