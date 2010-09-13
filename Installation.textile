@@ -26,7 +26,7 @@ Client setup
 
 Install "Firebug":http://getfirebug.com/ . Genetify uses Firebug to log messages.
 
-Set the config var REMOTE_BASE_URL in the top of genetify.js to the web root of your installation.
+Set the config var "REMOTE_BASE_URL":http://github.com/gregdingle/genetify/tree/master/genetify/genetify.js#L14 in the top of genetify.js to the web root of your installation.
 
 Test the full system by messing around on:
 
