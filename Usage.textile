@@ -229,14 +229,12 @@ goals in the past will be selected more frequently -- variants that have led
 to fewer goals will be selected less frequently. In this way, genes adapt to
 user feedback.
 
-
 Appendices
 ==========
 
 Testing your installation
 -------------------------
-
-Here is a useful sequence for testing genetify.js on a page.
+p(#debug). Here is a useful sequence for testing genetify.js on a page.
 
 1. Check for javascript errors. Genetify.js performs checks on load.
 
