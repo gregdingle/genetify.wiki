@@ -4,7 +4,7 @@ I created this software to enable webpage authors to accelerate their developmen
 
 Read this great "introduction by John Resig":http://ejohn.org/blog/genetic-ab-testing-with-javascript/.
 
-Discover how it works in the "interactive demo":http://demo.genetify.com/.
+Discover how it works in the "interactive demo":http://app.genetify.com/demo/.
 
 You can use genetify in two ways. The easiest is to use the free hosted service (app.genetify.com). With this option, all you need to learn is [[usage]].
 
