@@ -1,7 +1,7 @@
 Installing genetify on your own server
 ======================================
 
-Check out a copy of the code onto your server. Everything you need to run the web app is inside the sub-directory genetify. The rest is supporting files or experimental stuff. Setup follows a typical flow... set up database, webserver, filesystem permissions, base URL.
+Check out a copy of the code onto your server. Everything you need to run the web app is inside the sub-directory "genetify":http://github.com/gregdingle/genetify/tree/master/genetify. The rest is supporting files or experimental stuff. Setup follows a typical flow... set up database, webserver, filesystem permissions, base URL.
 
 Server setup
 ------------
@@ -13,7 +13,7 @@ Put database access info into CONFIG.php.
 
 Put the genetify sub-directory (or a symlink pointing to it) in a directory served by your webserver. PHP must be installed and enabled.
 
-"Set filesystem permissions":http://www.perlfect.com/articles/chmod.shtml to read and write in the genetify/cache directory, and the genetify/Browscap/cache directory. 
+"Set filesystem permissions":http://www.perlfect.com/articles/chmod.shtml to read and write in the "genetify/cache":http://github.com/gregdingle/genetify/tree/master/genetify/cache directory, and the "genetify/Browscap/cache":http://github.com/gregdingle/genetify/tree/master/genetify/Browscap/cache directory. 
 
 Test the installation from your browser by opening:
 
