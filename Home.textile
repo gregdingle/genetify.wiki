@@ -1,5 +1,5 @@
-Welcome to the home of genetify
--------------------------------------------
+h1. Welcome to the home of genetify
+
 I created this software to enable webpage authors to accelerate their development cycles. It is like A/B testing but it goes far beyond it. Some comparable commercially-provided services are "Google Website Optimizer":http://www.google.com/websiteoptimizer/, "optimost":http://www.optimost.com/, "maxymiser":http://www.maxymiser.com/. 
 
 Read a great "introduction by John Resig":http://ejohn.org/blog/genetic-ab-testing-with-javascript/.
