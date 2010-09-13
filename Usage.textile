@@ -46,7 +46,7 @@ displayed if genetify.js fails to load or execute.
 Below the style tag, insert a script tag referencing genetify.js.
 
 <pre>
-    <script type="text/javascript" src="genetify.js"></script>
+    <script type="text/javascript" src="http://app.genetify.com/genetify.js"></script>
 </pre>
 
 Genetify.js must be loaded *before* any other javascript upon which it is
