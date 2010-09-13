@@ -222,8 +222,16 @@ goals in the past will be selected more frequently -- variants that have led
 to fewer goals will be selected less frequently. In this way, genes adapt to
 user feedback.
 
-h2. View Results 
-At any point you can view the performance of the genes on a particular page by pressing "CTRL-G" or setting LOAD_CONTROLS to True (see below).
+h2. View Results
+
+Genetify tracks several metrics for the variants of each gene:
+
+* count - the number of times that variant was used
+* sum - the value of the goals accomplished when that variant was shown
+* avg - the expected value of showing that variant
+* weight - the percentage chance that variant will be shown
+
+At any point you can view the performance of the variants on a particular page by pressing <b>"CTRL-G"</b> or setting LOAD_CONTROLS to True (see below).
 
 h1. Appendices
 
