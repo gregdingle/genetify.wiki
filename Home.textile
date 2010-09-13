@@ -2,6 +2,8 @@ Welcome to the home of genetify
 -------------------------------------------
 I created this software to enable webpage authors to accelerate their development cycles by harnessing the power of natural selection. It is like A/B testing although it goes far beyond it. Some comparable commercially-provided services are "Google Website Optimizer":http://www.google.com/websiteoptimizer/, "optimost":http://www.optimost.com/, "maxymiser":http://www.maxymiser.com/. 
 
+Check out the "interactive demo":http://app.genetify.com/demo/.
+
 You can use genetify in two ways. The easiest is to use the free hosted service (app.genetify.com). With this option, all you need to learn is [[usage]].
 
 Alternatively, you can set up a genetify server on your own machine. You might want to do this if you are using genetify for some high traffic pages, you need to guarantee availability, you need to keep your data confidential, or you want to develop the genetify server-side code--the best reason! Follow the [[installation]] instructions to get started.
