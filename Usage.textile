@@ -301,6 +301,15 @@ genes on a page is written into a cookie when genetify.vary is called. When
 genetify.record.goal is subsequently called anywhere on the same domain, the
 information in the cookie will be read out.
 
+To ensure that this works as intended, you should set two of the config vars.
+
+<pre>
+    GENETIFY_CONFIG = {       
+       NAMESPACE: document.domain, // or some constant across pages of interest
+       USE_COOKIE: true // so the cookie containing the genome will be set
+    }
+</pre>
+
 h2. Running genetify on some condition
 
 You may want to target an experiment to one kind of visitor to your site. Or you may want to run genetify on a fraction of pageviews in order to be conservative. The easiest way to run genetify on some condition is to wrap genetify.vary in an _if_ statement.
