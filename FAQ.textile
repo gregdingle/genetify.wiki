@@ -1,0 +1,27 @@
+What is the algorithm genetify uses to optimize things?
+---
+The algorithm in use basically says that the weight given to a variant is equal to its share of past goals plus a declining constant. The declining constant is there to boost weights of all variants above zero but less as more data comes in. This is an ad-hoc algorithm with many alternatives, a true genetic algorithm being one of them. I plan on factoring out the algorithm part of genetify so people can swap in their algorithm of choice.
+
+I want to learn about genetic algorithms. Any recommendations?
+---
+I highly recommend De Jong's "textbook on evolutionary computation":http://www.amazon.com/Evolutionary-Computation-Kenneth-Jong/dp/0262041944/. There is also a nice "Perl module for genetic algorithms":http://search.cpan.org/~aqumsieh/AI-Genetic-0.05/Genetic.pm on CPAN by Ala Qumsieh.
+
+Is there a way to show the same variants to a visitor over repeated pageviews?
+---
+Yes, this is a feature of genetify that is turned on by default. The demo is perhaps confusing because it randomizes with every pageview. It wouldn't be much fun otherwise :)
+
+What happens if the server is absent or unreachable?
+---
+Genetify is designed to fail gracefully. Even if the server is completely absent, users will get a sensible default experience, because all the code for rendering is in the HTML document. The server only deals with results and optimization weights. All variants are hidden until genetify.vary is called. Until then, you just have a normal webpage.
+
+Do I need to know stats to use genetify?
+---
+As much as I love stats, you shouldn't need to learn them to use genetify. It can be thought of simply as getting a computer to figure out what is best to achieve a goal. If the goal is achieved more often after optimization than before, you know it has worked.
+
+Where has genetify been running?
+---
+It has been running for over a year on a couple of websites -- meaningoflife.tv and knottyboy.com. 
+
+Can genetify determine statistical signficance?
+---
+Genetify does not determine the statistical significance of its experiments because that is somewhat at odds with its feature of continuous optimization. However, you could do it yourself by disabling optimization (USE_RESULTS = false) then calculating a p-value from the averages and standard deviations of an experiment. I would love to see this become a built-in option of genetify.
