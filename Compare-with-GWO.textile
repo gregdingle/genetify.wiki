@@ -22,7 +22,7 @@ Here is my comparison, aiming to be as objective as possible.
 | Multiple experiments can share the same code for a goal | *{color:red}No.* For each additional experiment sharing a goal, you need to duplicate the goal and change the duplicate's ID. | *{color:green}Yes.* You can put in a call to genetify.goal once (say on your purchase page) then reuse that code for multiple experiments. |
 | Weighted goals | *{color:red}No.* GWO only allows a binary yes/no goal. | *{color:green}Yes.* You can assign any numeric value to a goal, for instance the price of an item. |
 | Multiple goals per experiment | *{color:red}No.* Although you can trigger the same goal in different ways. | *{color:green}Yes.* Goal values are summed to determine optimization. |
-| Attach goal to any event | *{color:red}By hack.* GWO expects you to put the goal in a <code><script></code> tag on the conversion page. | *{color:green}Yes.* You can simply call genetify.goal from anywhere. |
+| Attach a goal to any event | *{color:red}By hack.* GWO expects you to put the goal in a <code><script></code> tag on the conversion page. | *{color:green}Yes.* You can simply call genetify.goal from anywhere. |
 | Visibility into statistical algorithm | *{color:red}No.* Google does not say exactly how the significance of results are determined, although it sounds like they are using some kind of regression based on a normal distribution. | *{color:green}Yes.* You can look up the genetify algorithm line-by-line. You can also play with it based on real-time results. |
 | Reports |  *{color:green}Yes.* | *{color:red}Minimal.* Hopefully more coming soon. |
 | Real-time results |  *{color:red}No.* You must wait up to a day for results. | *{color:green}Yes.* |
