@@ -15,7 +15,7 @@ If you want to get started with genetify as quickly as possible, copy the code b
     <script type="text/javascript">
          GENETIFY_CONFIG = { USE_COOKIE: false, LOAD_CONTROLS: true };
     </script>
-    <script type="text/javascript" src="genetify.js"></script>
+    <script type="text/javascript" src="http://app.genetify.com/genetify.js"></script>
 
     <!-- genetified CSS -->
     <style type="text/css" media="all">
