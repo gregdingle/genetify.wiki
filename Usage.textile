@@ -1,5 +1,4 @@
-Using genetify on your webpage
-==============================
+h1. Using genetify on your webpage
 
 Loaded in a webpage, genetify.js lets you create _experiments_ in your code.
 Each experiment tests a group of alternatives and chooses the best one.
@@ -14,8 +13,7 @@ be turned into a _goal_ of an experiment by attaching to standard DOM events.
 The overarching aim of genetify.js is to make the programming of code experiments as
 natural as possible.
 
-Terminology
------------
+h2. Terminology
 
 Groups of CSS rules, javascript variables or HTML tags whose members are meant
 to be tested on users will be called _genes_, inspired by the unit of
@@ -27,8 +25,7 @@ vary one from the other in some purposeful way.
 To say that something is _genetified_ is to say that it has been branched off
 into multiple variants and is ready to be tested.
 
-Installation
-------------
+h2. Installation
 
 Insert a style tag into the head of a HTML document.
 
@@ -63,8 +60,7 @@ that calls the main function of genetify.
     </script>
 </pre>
 
-Defining genes
---------------
+h2. Defining genes
 
 This is the fun part. To make a new gene, you simply branch off some existing
 object and add a suffix to the new object. It is easiest to learn by example:
@@ -137,8 +133,7 @@ The common naming scheme across all types of genes is:
     GeneName + VariantMarker + VariantName
 </pre>
 
-How genes are varied
---------------------
+h2. How genes are varied
 
 On an abstract level, genes comprised of CSS rules and javascript variables
 are handled the same way. One of the variants (including the original) is
@@ -177,8 +172,7 @@ designated default.
 Note that applying "genetify_enabled" to elements whose default display
 property is not "block" may cause trouble. Read below for a simple workaround. 
 
-Defining goals
---------------
+h2. Defining goals
 
 This is the other fun part. To genetify.js, a _goal_ is the calling of a
 special function, genetify.record.goal, that sends a request to the genetify
@@ -209,8 +203,7 @@ The name of a goal can be any string less than 255 characters. The value of a
 goal can be any positive number. The value affects the relative weight of a
 goal when multiple goals exist on a single site.
 
-How goals influence genes
--------------------------
+h2. How goals influence genes
 
 The point of recording goals is to influence the selection of variants. As
 explained above, recording a goal sends information to a remote server. The
@@ -229,11 +222,10 @@ goals in the past will be selected more frequently -- variants that have led
 to fewer goals will be selected less frequently. In this way, genes adapt to
 user feedback.
 
-Appendices
-==========
+h1. Appendices
 
-Testing your installation
--------------------------
+h2. Testing your installation
+
 p(#debug). Here is a useful sequence for testing genetify.js on a page.
 
 1. Check for javascript errors. Genetify.js performs checks on load.
@@ -257,8 +249,7 @@ loads.
 7. Add GeneName + VariantMarker + VariantName markup to the remaining things
 you want to vary.
 
-Configuration options
----------------------
+h2. Configuration options
 
 Genetify.js will read in certain configuration options in the global variable
 "GENETIFY_CONFIG" when it first loads. Names and descriptions are below.
@@ -292,16 +283,14 @@ Defaults are values shown.
     }
 </pre>
 
-Goals on different pages than genes
------------------------------------
+h2. Goals on different pages than genes
 
 Goals can be recorded on any page, even one without genes. Information about
 genes on a page is written into a cookie when genetify.vary is called. When
 genetify.record.goal is subsequently called anywhere on the same domain, the
 information in the cookie will be read out.
 
-Running genetify on some condition
------------------------------------
+h2. Running genetify on some condition
 
 You may want to target an experiment to one kind of visitor to your site. Or you may want to run genetify on a fraction of pageviews in order to be conservative. The easiest way to run genetify on some condition is to wrap genetify.vary in an _if_ statement.
 
@@ -316,8 +305,7 @@ Then you will also need to check for pageview_xid before recording a goal or els
 </pre>
 
 
-Showing/hiding non-block elements
----------------------------------
+h2. Showing/hiding non-block elements
 
 The special CSS class "genetify_enabled" specifies the display mode of
 genetified HTML elements throughout the page. By default, it is set to
@@ -336,8 +324,7 @@ you could leave the default as "block" and make only spans display "inline".
     span.genetify_enabled { display: inline; }         
 </pre>
 
-Grouping elements as a single variant
--------------------------------------
+h2. Grouping elements as a single variant
 
 Genetify allows multiple elements to switched on and off as a single variant.
 A group of elements are denoted as a single variant in a natural way:
@@ -354,8 +341,7 @@ appropriate text. Note that the other types of variants -- additive CSS rules,
 CSS rules and javascript -- may affect multiple HTML elements by their
 inherent operation.
 
-Calling for one type of gene
-----------------------------
+h2. Calling for one type of gene
 
 It is possible to call genetify.vary for only a specific type of gene. This
 might be useful for optimizing peformance or avoiding buggy interactions. The
@@ -374,8 +360,7 @@ It is also possible to call for multiple types.
     genetify.vary('javascript', 'CSSRules');         
 </pre>
 
-Calling at will
----------------
+h2. Calling at will
 
 Advanced users should know that it is possible to successfully call
 genetify.vary from different stages of a normal page load. The important point
@@ -406,8 +391,7 @@ page load, maybe after an AJAX request. The function should always act on
 whatever genes are accessible when called, but switching variants after
 default variants have lingered onscreen may surprise the user.
 
-Onscreen flickering
--------------------
+h2. Onscreen flickering
 
 Because of the immediate rendering of content by browsers, calling
 genetify.vary late in the page load process can cause an apparent flicker
@@ -423,8 +407,7 @@ genetify.vary as early as possible. For example:
     </script>
 </pre>
 
-Performance
------------
+h2. Performance
 
 With all the scanning of namespaces, it is fair to ask how genetify affects
 page load performance. Based on real world data across all browsers,
@@ -440,8 +423,7 @@ genes. See the section "Calling at will" above. On pages where no genes exist
 initialization time can be skipped by specifiying "NO_VARYING" as a
 configuration option.
 
-Warning: Internet Explorer
---------------------------
+h2. Warning: Internet Explorer
 
 Genetify.vary does not work the same way for external javascript in Internet
 Explorer.
