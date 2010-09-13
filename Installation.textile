@@ -20,7 +20,7 @@ GRANT ALL ON genetify.* TO 'genetify_user'@'%';
 FLUSH PRIVILEGES;
 </pre>
 
-Put database access info into CONFIG.php.
+Put database access info into "CONFIG.php":http://github.com/gregdingle/genetify/tree/master/genetify/CONFIG.php.
 
 <pre>
 vi genetify/CONFIG.php
