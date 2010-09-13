@@ -1,4 +1,6 @@
-Welcome to genetify. I created this software to enable webpage authors to accelerate the development of their webpages by harnessing the power of natural selection. It is like A/B testing although it goes far beyond it. Some comparable commercially-provided services are "Google Website Optimizer":http://www.google.com/websiteoptimizer/, "optimost":http://www.optimost.com/, "maxymiser":http://www.maxymiser.com/. 
+Welcome to genetify
+---------------------------
+I created this software to enable webpage authors to accelerate the development of their webpages by harnessing the power of natural selection. It is like A/B testing although it goes far beyond it. Some comparable commercially-provided services are "Google Website Optimizer":http://www.google.com/websiteoptimizer/, "optimost":http://www.optimost.com/, "maxymiser":http://www.maxymiser.com/. 
 
 You can use genetify in two ways. The easiest is to use the free hosted service (app.genetify.com). With this option, all you need to learn is [[usage]].
 
