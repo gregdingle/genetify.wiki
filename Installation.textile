@@ -9,11 +9,31 @@ Server setup
 "Create a database":http://dev.mysql.com/doc/refman/5.1/en/create-database.html for genetify.
 "Execute":http://dev.mysql.com/doc/refman/5.0/en/batch-commands.html schema.sql in the new database.
 "Create a user":http://dev.mysql.com/doc/refman/5.0/en/create-user.html for genetify that has read and write "privileges":http://dev.mysql.com/doc/refman/5.0/en/grant.html over the new database.
+
+<pre>
+CREATE DATABASE genetify;
+USE genetify;
+SOURCE schema.sql;
+
+CREATE USER genetify_user IDENTIFIED BY 'mypassword';
+GRANT ALL ON genetify.* TO 'genetify_user'@'%';
+FLUSH PRIVILEGES;
+</pre>
+
 Put database access info into CONFIG.php.
+
+<pre>
+vi genetify/CONFIG.php
+</pre>
 
 Put the genetify sub-directory (or a symlink pointing to it) in a directory served by your webserver. PHP must be installed and enabled.
 
 "Set filesystem permissions":http://www.perlfect.com/articles/chmod.shtml to read and write in the "genetify/cache":http://github.com/gregdingle/genetify/tree/master/genetify/cache directory, and the "genetify/Browscap/cache":http://github.com/gregdingle/genetify/tree/master/genetify/Browscap/cache directory. 
+
+<pre>
+chmod 777 genetify/cache
+chmod 777 genetify/Browscap/cache
+</pre>
 
 Test the installation from your browser by opening:
 
