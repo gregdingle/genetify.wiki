@@ -54,7 +54,7 @@ supposed to act, so typically it should be inserted as the first script tag in
 the head. As a small optimization, you could put it below any scripts you know
 will not be genetified.
 
-At the bottom of the page, just before the </body> tag, insert a script tag
+At the bottom of the page, just before the <code></body></code> tag, insert a script tag
 that calls the main function of genetify.
 
 <pre>
