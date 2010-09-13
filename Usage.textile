@@ -222,6 +222,9 @@ goals in the past will be selected more frequently -- variants that have led
 to fewer goals will be selected less frequently. In this way, genes adapt to
 user feedback.
 
+h2. View Results 
+At any point you can view the performance of the genes on a particular page by pressing "CTRL-G" or setting LOAD_CONTROLS to True (see below).
+
 h1. Appendices
 
 h2. Testing your installation
