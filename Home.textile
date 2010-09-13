@@ -1,7 +1,7 @@
 genetify.js
 ===========
 
-Loaded in a webpage, genetify.js lets you create "experiments" in your code.
+Loaded in a webpage, genetify.js lets you create _experiments_ in your code.
 Each experiment tests a group of alternatives and chooses the best one.
 
 Genetify.js works with groups of CSS rules, javascript variables and HTML
@@ -9,22 +9,22 @@ tags. The groups are defined implicitly by adding special suffixes like "_vBeta"
 to an object's original name.
 
 Experiments are evaluated by user feedback. Any kind of user interaction can
-be turned into a "goal" of an experiment by using standard DOM events.
+be turned into a _goal_ of an experiment by using standard DOM events.
 
-The aim of genetify.js was to make the programming of code "experiments" as
+The aim of genetify.js was to make the programming of code experiments as
 natural as possible.
 
 Terminology
 -----------
 
 Groups of CSS rules, javascript variables or HTML tags whose members are meant
-to be tested on users will be called "genes", inspired by the unit of
+to be tested on users will be called _genes_, inspired by the unit of
 selection in biological evolution.
 
-The members of those groups will be called "variants" because they should each
+The members of those groups will be called _variants_ because they should each
 vary one from the other in some purposeful way.
 
-To say that something is "genetified" is to say that it has been branched off
+To say that something is _genetified_ is to say that it has been branched off
 into multiple variants and is ready to be tested.
 
 Installation
@@ -96,7 +96,7 @@ name. The other type of CSS gene, an additive rule, takes a "." instead of a
 </pre>
 
 The functional differences between these two types are explained in the
-section "How genes are varied".
+section _How genes are varied_.
 
 Javascript variables are genetified in the same way as CSS Rules. For example:
 
@@ -180,7 +180,7 @@ property is not "block" may cause trouble. Read below for a simple workaround.
 Defining goals
 --------------
 
-This is the other fun part. To genetify.js, a "goal" is the calling of a
+This is the other fun part. To genetify.js, a _goal_ is the calling of a
 special function, genetify.record.goal, that sends a request to the genetify
 server. The request contains information on the goal and gene variants that
 have been selected on the site. Each goal must be given a name and a value.
@@ -329,8 +329,8 @@ Genetify allows multiple elements to switched on and off as a single variant.
 A group of elements are denoted as a single variant in a natural way:
 
 <pre>
-    <div class="emotion v happy"> [:-)] </div>            
-    <div class="emotion v sad"> [:-(] </div>            
+    <div class="emotion v happy"> :-D </div>            
+    <div class="emotion v sad"> :-( </div>            
     <div class="emotion v happy"> I'm happy </div>            
     <div class="emotion v sad"> I'm sad </div>
 </pre>
