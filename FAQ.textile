@@ -24,6 +24,8 @@ h2. Where has genetify been running?
 
 It has been running for over a year on a couple of websites -- meaningoflife.tv and knottyboy.com. 
 
-h2. Can genetify determine statistical signficance?
+h2. Does genetify determine statistical signficance?
 
-Genetify does not determine the statistical significance of its experiments because that is somewhat at odds with its feature of continuous optimization. However, you could do it yourself by disabling optimization (USE_RESULTS = false) then calculating a p-value from the averages and standard deviations of an experiment. I would love to see this become a built-in option of genetify.
+Genetify reports a statistical measure of confidence in observed differences between variants of a gene. You can use it to say things like "We are 86% sure there is a difference between these two buttons." The confidence is calculated from the Chi-square distribution. See the "source":http://github.com/gregdingle/genetify/blob/master/genetify/genetify.js#L1280. 
+
+However, Genetify does not use this measure directly in its optimization decision. This is an area that is ripe for improvement by someone who knows more about statistical optimization than me. You can do your own analysis or optimization with the basic numbers contained in genetify.results.
