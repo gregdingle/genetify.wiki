@@ -9,3 +9,5 @@ Discover how it works in the "interactive demo":http://app.genetify.com/demo/. N
 You can use genetify in two ways. The easiest is to use the free hosted service (app.genetify.com). With this option, all you need to learn is [[usage]].
 
 Alternatively, you can set up a genetify server on your own machine. You might want to do this if you are using genetify for some high traffic pages, you need to guarantee availability, you need to keep your data confidential, or you want to develop the genetify server-side code--the best reason! Follow the [[installation]] instructions to get started.
+
+Post any questions to the "mailing list":http://groups.google.com/group/genetify.
