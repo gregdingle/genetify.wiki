@@ -4,14 +4,14 @@ Using genetify on your webpage
 Loaded in a webpage, genetify.js lets you create _experiments_ in your code.
 Each experiment tests a group of alternatives and chooses the best one.
 
-Genetify.js works with groups of CSS rules, javascript variables and HTML
+Genetify.js works with groups of CSS rules, javascript variables or HTML
 tags. The groups are defined implicitly by adding special suffixes like "_vBeta"
 to an object's original name.
 
 Experiments are evaluated by user feedback. Any kind of user interaction can
-be turned into a _goal_ of an experiment by using standard DOM events.
+be turned into a _goal_ of an experiment by attaching to standard DOM events.
 
-The aim of genetify.js was to make the programming of code experiments as
+The overarching aim of genetify.js was to make the programming of code experiments as
 natural as possible.
 
 Terminology
