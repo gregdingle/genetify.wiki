@@ -1,3 +1,5 @@
+bq. ATTENTION: I no longer maintain genetify. The world has moved on and so have I. I still love the ideas behind genetify, so please feel free to contact me if you feel the same.
+
 h1. Welcome to the home of genetify
 
 I created this software to enable webpage authors to accelerate their development cycles. It is like A/B testing but it goes beyond it. Some comparable commercially-provided services are "Google Website Optimizer":http://www.google.com/websiteoptimizer/, "optimost":http://www.optimost.com/, "maxymiser":http://www.maxymiser.com/. 
